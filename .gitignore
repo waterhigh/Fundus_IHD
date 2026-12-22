@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.zip
+3M_results/
+3M_logs/
+inference_results/
+test_results_xilidu_pic_both/
+*.log
